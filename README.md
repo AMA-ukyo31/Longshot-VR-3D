@@ -1,5 +1,7 @@
 # Longshot-VR-3D
 
+<img width="1918" height="1078" alt="capture-3d-stereo" src="https://github.com/user-attachments/assets/fa013994-1e7f-4737-ad79-f5fa45cd1c75" />
+
 **True stereoscopic 3D for Longshot 4.3.1, in a VR headset or on a 3D TV.**
 The game draws one picture for each eye: no alternate frames, no depth trick.
 
